@@ -11,7 +11,9 @@ Journal: Situation, altes Verhalten, neues Verhalten.
 Setup: Ziele ändern, JSON-Backup exportieren/importieren, heutige Reps zurücksetzen.
 Ein neuer Kalendertag erzeugt automatisch eine neue Liste. Frühere Tage bleiben gespeichert.
 
-WICHTIG: Lokaler Speicher ist kein garantiert dauerhaftes Backup. Bei Löschen der App/Webdaten, Speicherbereinigung oder Gerätewechsel können Daten verloren gehen. Regelmäßig unter Setup exportieren. Keine Synchronisation zwischen Geräten. Import ersetzt den vorhandenen Datenbestand.
+WICHTIG: Lokaler Speicher ist kein garantiert dauerhaftes Backup. 
+Bei Löschen der App/Webdaten, Speicherbereinigung oder Gerätewechsel können Daten verloren gehen. Regelmäßig unter Setup exportieren. 
+Keine Synchronisation zwischen Geräten. Import ersetzt den vorhandenen Datenbestand.
 
 LOKAL AM COMPUTER TESTEN
 Im App-Ordner: python3 -m http.server 8000
