@@ -1,6 +1,7 @@
 COMMUNICATION OS — Version 1.0
 
-Die App speichert Daten ausschließlich im lokalen Webspeicher. Die App-Dateien werden beim ersten Online-Aufruf per Service Worker für Offline-Nutzung zwischengespeichert. Eine direkt aus Dateien geöffnete HTML-Datei ist keine zuverlässig installierbare iPhone-PWA. Die Hosting-Adresse beibehalten, da Daten an die jeweilige App/Adresse gebunden sind.
+Die App speichert Daten ausschließlich im lokalen Webspeicher. Die App-Dateien werden beim ersten Online-Aufruf per Service Worker für Offline-Nutzung zwischengespeichert. 
+Eine direkt aus Dateien geöffnete HTML-Datei ist keine zuverlässig installierbare iPhone-PWA. Die Hosting-Adresse beibehalten, da Daten an die jeweilige App/Adresse gebunden sind.
 
 NUTZUNG
 Heute: Basisübungen und wechselnder Fokus, + und − zum Zählen.
